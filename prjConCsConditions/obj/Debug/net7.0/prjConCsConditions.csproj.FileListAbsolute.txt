@@ -1,0 +1,15 @@
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/bin/Debug/net7.0/prjConCsConditions
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/bin/Debug/net7.0/prjConCsConditions.deps.json
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/bin/Debug/net7.0/prjConCsConditions.runtimeconfig.json
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/bin/Debug/net7.0/prjConCsConditions.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/bin/Debug/net7.0/prjConCsConditions.pdb
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/prjConCsConditions.csproj.AssemblyReference.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/prjConCsConditions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/prjConCsConditions.AssemblyInfoInputs.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/prjConCsConditions.AssemblyInfo.cs
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/prjConCsConditions.csproj.CoreCompileInputs.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/prjConCsConditions.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/refint/prjConCsConditions.dll
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/prjConCsConditions.pdb
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/prjConCsConditions.genruntimeconfig.cache
+/Users/nadadalbah/Repos/2023/LaSalle/Automne/420-AP1-AS/prjConCsConditions/prjConCsConditions/obj/Debug/net7.0/ref/prjConCsConditions.dll
